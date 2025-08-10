@@ -1,0 +1,16 @@
+{
+  "name": "neo-design-patterns-final",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3001",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 3001"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.10"
+  }
+}
